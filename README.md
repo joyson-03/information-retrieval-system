@@ -66,7 +66,7 @@ python app.py
 Command-line interface:
 
 ```bash
-python irs_assignment.py
+python irs.py
 ```
 
 ## Project Structure
