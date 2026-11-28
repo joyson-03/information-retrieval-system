@@ -74,7 +74,7 @@ python irs_assignment.py
 | File | Description |
 |------|-------------|
 | app.py | Gradio graphical interface |
-| irs_assignment.py | Core IRS algorithms |
+| irs.py | Core IRS algorithms |
 | requirements.txt | Project dependencies |
 | README.md | Project documentation |
 
