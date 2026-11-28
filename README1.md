@@ -375,16 +375,6 @@ If the core file retains its original name `irs_assignment.py`, run `python irs_
 | No documents match | Check the query syntax and confirm that the terms survive preprocessing. |
 | PDF has no extractable text | Use a text-based PDF or perform OCR first. |
 
-## Team and academic context
-
-Developed as a three-member academic project for the **Information Retrieval Systems** subject (Assignment 1, Part B). The objective is to understand and demonstrate foundational retrieval techniques through interactive, reproducible examples.
-
-| Member | Name | Roll number |
-| --- | --- | --- |
-| 1 | Add name | Add roll number |
-| 2 | Add name | Add roll number |
-| 3 | Add name | Add roll number |
-
 ## References
 
 - [NLTK documentation](https://www.nltk.org/)
