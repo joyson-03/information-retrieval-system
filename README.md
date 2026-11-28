@@ -1,34 +1,94 @@
-# IRS Lab — Assignment 1 Part B
+# Information Retrieval System (IRS)
 
-A local Gradio web interface for text preprocessing, Boolean retrieval, permuterm indexing and Levenshtein edit distance. The algorithms are reused from `irs_assignment.py`.
+An interactive Information Retrieval System developed using
+Python, NLTK, scikit-learn and Gradio.
 
-## Run on Windows, macOS or Linux
+## Features
 
-Install Python 3.10+ (3.11 or 3.12 recommended). Extract the ZIP and open a terminal inside the extracted `IRS_GUI` folder. Then run:
+- Text preprocessing
+  - Lowercasing
+  - Tokenization
+  - Punctuation removal
+  - Stop-word removal
+  - Porter stemming
+
+- Boolean retrieval
+  - Dynamic document collection
+  - Inverted index
+  - AND, OR and NOT operators
+  - Complex Boolean queries
+
+- Permuterm indexing
+  - Cyclic word rotations
+  - Wildcard query matching
+
+- Edit distance
+  - Levenshtein distance
+  - Word transformation
+  - Insertion, deletion and substitution
+
+- Interactive graphical user interface
+- PDF, Word and TXT document support
+- Menu-driven command-line interface
+
+## Technologies Used
+
+- Python
+- NLTK
+- scikit-learn
+- Gradio
+- PyPDF
+- python-docx
+
+## Installation
+
+Clone the repository:
 
 ```bash
-python -m pip install -r requirements.txt
+git clone https://github.com/joyson-03/information-retrieval-system.git
+cd information-retrieval-system
+```
+
+Install the dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Run the Application
+
+Graphical user interface:
+
+```bash
 python app.py
 ```
 
-Open the local URL printed in the terminal (normally http://127.0.0.1:7860). The app also attempts to open the browser. No NLTK corpus downloads are needed. Keep the terminal running; press Ctrl+C to stop.
+Command-line interface:
 
-## Google Colab
-
-Upload and extract the ZIP, change into the extracted folder, install the requirements, then run:
-
-```python
-from app import build_app, THEME, CSS
-build_app().launch(share=True, theme=THEME, css=CSS)
+```bash
+python irs_assignment.py
 ```
 
-The share URL is public to anyone who has the link. Do not upload private documents to a public demo.
+## Project Structure
 
-## Demonstration
+| File | Description |
+|------|-------------|
+| app.py | Gradio graphical interface |
+| irs_assignment.py | Core IRS algorithms |
+| requirements.txt | Project dependencies |
+| README.md | Project documentation |
 
-- Preprocessing: run the prefilled text, or paste/upload TXT, text-based PDF or DOCX. Inspect each preprocessing stage.
-- Boolean retrieval: edit or add documents, import files, or choose a sample query. `cloud AND storage` returns D1 and D4. Operators use NOT > AND > OR precedence.
-- Permuterm: `hello` generates six rotations. `he*o` matches. One wildcard is supported.
-- Edit distance: `kitten` to `sitting` gives distance 3 and the intermediate operations.
+## Applications
 
-Notes: The pipeline uses Porter stemming and scikit-learn's English stop-word list, not lemmatization. PDF extraction does not perform OCR; DOCX import reads paragraphs. Boolean search uses normalized single-word terms; phrase queries are not supported. Edit distance is case-sensitive and operates on characters. Files stay local with the default launch configuration.
+- Information retrieval
+- Document searching
+- Text normalization
+- Wildcard searching
+- Spelling correction
+
+## Academic Project
+
+Subject: Information Retrieval Systems
+
+Developed as part of an academic assignment to demonstrate
+fundamental information retrieval techniques.
