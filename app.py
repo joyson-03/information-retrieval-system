@@ -5,7 +5,7 @@ import gradio as gr
 from docx import Document
 from pypdf import PdfReader
 from nltk.metrics.distance import edit_distance_align
-from irs_assignment import (preprocess, inverted_index, boolean_query,
+from irs import (preprocess, inverted_index, boolean_query,
                             permuterm_index, transform_word,
                             wordpunct_tokenize, ENGLISH_STOP_WORDS)
 
